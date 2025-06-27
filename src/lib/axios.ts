@@ -6,7 +6,7 @@ if (!BASE_URL) {
 }
 
 const adminApi = axios.create({
-    baseURL: BASE_URL,
+    baseURL: BASE_URL + "/admin/posts",
     headers: {
         "Content-Type": "application/json",
     },
